@@ -66,10 +66,6 @@ func exploHot() {
 		})
 	}
 
-	ticks = ticks[:len(ticks)-1]
-	yValues = yValues[:len(yValues)-1]
-	xValues = xValues[:len(xValues)-1]
-
 	graph := chart.Chart{
 		Title: "number of heat wave day",
 		XAxis: chart.XAxis{
